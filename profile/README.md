@@ -16,19 +16,19 @@
     <td align="center" width="33%">
       <a href="#gz-downloader"><img src="assets/gz-downloader-icono.svg" width="88" alt="Icono de GZ Downloader"></a>
       <h3>GZ Downloader</h3>
-      <p>Guarda vídeos y música<br>para verlos sin internet.</p>
+      <p>Guarda vídeos y música para verlos sin internet.</p>
       <a href="https://github.com/gz-tools/gz-downloader/releases/latest"><img src="https://img.shields.io/badge/Descargar-gratis-58cfae?style=for-the-badge&labelColor=13211d" alt="Descargar GZ Downloader"></a>
     </td>
     <td align="center" width="33%">
       <a href="#gz-drop"><img src="assets/gz-drop-icono.svg" width="88" alt="Icono de GZ Drop"></a>
       <h3>GZ Drop</h3>
-      <p>Pasa archivos del móvil al PC<br>(y al revés) sin cables.</p>
+      <p>Pasa archivos entre el móvil y el PC, sin cables.</p>
       <a href="https://github.com/gz-tools/gz-drop/releases/latest"><img src="https://img.shields.io/badge/Descargar-gratis-86c8ff?style=for-the-badge&labelColor=13211d" alt="Descargar GZ Drop"></a>
     </td>
     <td align="center" width="33%">
       <a href="#gz-clean"><img src="assets/gz-clean-icono.svg" width="88" alt="Icono de GZ Clean"></a>
       <h3>GZ Clean</h3>
-      <p>Haz sitio en el disco y quita<br>los programas que sobran.</p>
+      <p>Haz sitio en el disco y quita lo que sobra.</p>
       <img src="https://img.shields.io/badge/Muy-pronto-c3b3ff?style=for-the-badge&labelColor=13211d" alt="Muy pronto">
     </td>
   </tr>
