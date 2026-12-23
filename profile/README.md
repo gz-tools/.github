@@ -161,7 +161,7 @@ Queremos oír las dos cosas. Cuéntanoslo en la app que toque: [GZ Downloader](h
 ---
 
 <p align="center">
-  <img src="assets/nido.png" width="72" alt="El nido de GZ Tools, con tres huevos"><br>
+  <img src="assets/logo.svg" width="96" alt="El logo de GZ Tools: un huevo agrietado con un ojo que te mira"><br>
   <b>Quedan huevos por abrir.</b><br>
   <sub>Algo se mueve ahí dentro. Pásate de vez en cuando.</sub>
 </p>
