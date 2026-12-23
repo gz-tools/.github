@@ -1,144 +1,159 @@
 <p align="center">
-  <img src="assets/cabecera.png" alt="gz-tools: herramientas pequeñas, rápidas y bonitas. Cada una, con su pájaro." width="100%">
+  <a href="https://tools.gontzi.dev"><img src="assets/cabecera.svg" alt="GZ Tools. Menudos pájaros: programas pequeños, gratis y con mucha pluma." width="100%"></a>
 </p>
-
-<h3 align="center">Programas pequeños y gratis para el día a día.</h3>
-
-<p align="center">
-  Sin cuentas, sin anuncios y sin letra pequeña. Los instalas, hacen una cosa y la hacen bien.<br>
-  Cada uno tiene su pájaro, y todos viven en el mismo nido.
-</p>
-
-<br>
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="#gz-downloader"><img src="assets/gz-downloader-icono.svg" width="88" alt="Icono de GZ Downloader"></a>
+      <a href="#-gz-downloader"><img src="assets/gz-downloader-inicio.png" alt="GZ Downloader: la urraca pregunta «¿Qué nos llevamos hoy?»"></a>
       <h3>GZ Downloader</h3>
-      <p>Guarda vídeos y música para verlos sin internet.</p>
+      <p>Se lleva vídeos y música al nido.</p>
       <a href="https://github.com/gz-tools/gz-downloader/releases/latest"><img src="https://img.shields.io/badge/Descargar-gratis-58cfae?style=for-the-badge&labelColor=13211d" alt="Descargar GZ Downloader"></a>
     </td>
     <td align="center" width="33%">
-      <a href="#gz-drop"><img src="assets/gz-drop-icono.svg" width="88" alt="Icono de GZ Drop"></a>
+      <a href="#-gz-drop"><img src="assets/gz-drop-inicio.png" alt="GZ Drop: la golondrina dice «Buscando a los tuyos…»"></a>
       <h3>GZ Drop</h3>
-      <p>Pasa archivos entre el móvil y el PC, sin cables.</p>
+      <p>Pasa cosas del móvil al PC, volando.</p>
       <a href="https://github.com/gz-tools/gz-drop/releases/latest"><img src="https://img.shields.io/badge/Descargar-gratis-86c8ff?style=for-the-badge&labelColor=13211d" alt="Descargar GZ Drop"></a>
     </td>
     <td align="center" width="33%">
-      <a href="#gz-clean"><img src="assets/gz-clean-icono.svg" width="88" alt="Icono de GZ Clean"></a>
+      <a href="#-gz-clean"><img src="assets/gz-clean-inicio.png" alt="GZ Clean: el alimoche pregunta «¿Qué disco olfateo?»"></a>
       <h3>GZ Clean</h3>
-      <p>Haz sitio en el disco y quita lo que sobra.</p>
-      <img src="https://img.shields.io/badge/Muy-pronto-c3b3ff?style=for-the-badge&labelColor=13211d" alt="Muy pronto">
+      <p>Se zampa lo que le sobra a tu disco.</p>
+      <a href="https://github.com/gz-tools/gz-clean/releases/latest"><img src="https://img.shields.io/badge/Descargar-gratis-c3b3ff?style=for-the-badge&labelColor=13211d" alt="Descargar GZ Clean"></a>
     </td>
   </tr>
 </table>
+
+## 👋 Hola, pasa, que hay sitio en el nido
+
+Aquí hacemos programas para esas tareas tontas que siempre acaban en «¿y esto cómo se hacía?». Cada uno hace **una sola cosa**, la hace bien y tiene un pájaro que se lo toma muy en serio.
+
+No cuestan nada, no llevan anuncios y no te piden que te registres. El pájaro tampoco quiere tu correo. No sabría qué hacer con él.
 
 <br>
 
 ## <img src="assets/gz-downloader-icono.svg" width="36" align="top"> GZ Downloader
 
-**La urraca se lleva al nido lo que le gusta.** Pega un enlace y en un momento tienes el vídeo o la canción en tu ordenador, para verlo en el tren, en el avión o donde no llegue el wifi.
+### La urraca. Ve algo que brilla y se lo lleva.
+
+Copias el enlace de un vídeo, lo pegas y ya es tuyo: para el tren, para el avión o para el pueblo de tus abuelos, donde el wifi es una leyenda.
 
 <p align="center">
-  <img src="assets/gz-downloader-app.png" width="88%" alt="GZ Downloader: pega un enlace y descarga">
+  <img src="assets/gz-downloader-app.png" width="85%" alt="GZ Downloader con un vídeo listo para descargar: eliges formato, calidad y subtítulos">
 </p>
 
-- 🎬 **Vídeo o solo el audio**, en la calidad que elijas (MP4, MKV, MP3, M4A…)
-- 📚 **Listas y canales enteros** de una vez, y síguelos para bajar lo nuevo
-- ⏸️ **Pausa y sigue** cuando quieras, con todo en una cola
-- ✂️ **Sin patrocinios**: puede saltarse esos trozos del vídeo, si lo activas
-- 🧩 **Botón «Descargar con GZ»** en Chrome y Edge, para no copiar enlaces
-- 🔄 **Se actualiza sola**
+- 🎬 **Vídeo o solo la música.** Tú eliges formato y calidad. Si no sabes cuál, deja el que viene y acertarás.
+- 📚 **Listas y canales enteros**, de una sentada. Puedes seguirlos para enterarte de lo nuevo.
+- ✂️ **Adiós, «este vídeo está patrocinado por…».** Si lo activas, se salta esos trozos.
+- ⏸️ **Pausa y sigue** cuando te venga bien. La urraca espera.
 
-<sub>Úsala con contenido tuyo, libre o que tengas permiso para descargar.</sub>
+**Para** Windows y Linux · **[Descargar GZ Downloader](https://github.com/gz-tools/gz-downloader/releases/latest)**
 
-**Funciona en:** Windows 10 y 11 · Linux &nbsp;→&nbsp; **[Descargar la última versión](https://github.com/gz-tools/gz-downloader/releases/latest)**
+<sub>La urraca tiene fama de ladrona, pero tú no: úsala con contenido tuyo, libre o que tengas permiso para descargar.</sub>
 
 <br>
 
 ## <img src="assets/gz-drop-icono.svg" width="36" align="top"> GZ Drop
 
-**La golondrina va y vuelve entre tus casas.** Abre GZ Drop en dos dispositivos conectados al mismo wifi y pásate fotos, vídeos, carpetas o un texto. Sin cables, sin cuentas y sin subir nada a internet.
+### La golondrina. Mensajera, puntual y sin comisiones.
+
+¿Todavía te mandas las fotos a ti mismo por WhatsApp? No pasa nada, todos lo hemos hecho. Abre GZ Drop en el móvil y en el ordenador, con los dos en el mismo wifi, elige qué mandar y toca a quién. La golondrina se encarga.
 
 <p align="center">
-  <img src="assets/gz-drop-app.png" width="88%" alt="GZ Drop: suelta archivos y envíalos a tus dispositivos">
+  <img src="assets/gz-drop-app.png" width="85%" alt="GZ Drop en el móvil: si un envío se corta, enseña qué falta y sigue donde iba">
 </p>
 
-- 📱 **Del móvil al PC y del PC al móvil**: Windows, Linux y Android
-- 📂 **Carpetas enteras**, aunque tengan miles de fotos
-- ⏯️ **Si se corta, sigue donde lo dejó**
-- 🔒 **Todo se queda en tu casa**: los archivos van directos de un aparato a otro
-- 🙅 **Nunca borra nada tuyo**: si un archivo ya existe, no lo machaca
-- 🤝 **Se entiende con LocalSend**, por si alguien de casa ya lo usa
+- 📱 **Del móvil al PC, del PC al móvil** y de un PC a otro.
+- 📂 **Carpetas enteras.** Las 3.000 fotos de las vacaciones también, incluidas las 40 iguales del atardecer.
+- 🔁 **Si se corta, sigue donde iba.** No hay que empezar de cero ni soltar palabrotas.
+- 🏠 **Todo se queda en casa.** Los archivos van directos de un aparato a otro, sin darse una vuelta por internet.
+- 🔗 **¿El otro no tiene la app?** Le enseñas un código QR y lo descarga desde su navegador.
 
-**Funciona en:** Windows 10 y 11 · Linux · Android &nbsp;→&nbsp; **[Descargar la última versión](https://github.com/gz-tools/gz-drop/releases/latest)**
+**Para** Windows, Android y Linux · **[Descargar GZ Drop](https://github.com/gz-tools/gz-drop/releases/latest)**
 
 <br>
 
 ## <img src="assets/gz-clean-icono.svg" width="36" align="top"> GZ Clean
 
-**El alimoche se come lo que sobra.** Mira en segundos qué está llenando tu disco, limpia lo que no sirve y desinstala programas sin dejar restos. Todo en un solo programa de pocos megas.
+### El alimoche. Un buitre, sí, pero de los buenos.
+
+Tu disco está lleno y juras que no has guardado nada. El alimoche lo sobrevuela, te enseña quién se está comiendo el sitio y se come él lo que sobra. Es su trabajo y además le gusta.
 
 <p align="center">
-  <img src="assets/gz-clean-app.png" width="88%" alt="GZ Clean: el disco en anillos, con lo que más ocupa">
+  <img src="assets/gz-clean-app.png" width="85%" alt="GZ Clean enseña en anillos de colores qué ocupa el disco y pregunta «¿Qué me como?»">
 </p>
 
-- 🍩 **Ve qué ocupa tu disco**, en anillos que puedes explorar con el ratón
-- 🧹 **Limpieza segura**: papelera, temporales, cachés… nunca toca tus fotos ni documentos
-- 📦 **Desinstala varios programas a la vez** y busca lo que dejan atrás
-- 🚀 **Tú decides qué arranca** al encender el ordenador
-- 👯 **Encuentra archivos repetidos** y te quedas con el original
-- 🛟 **Todo tiene vuelta atrás**: lo borrado va a la papelera, y crea un punto de restauración antes de desinstalar
+- 🍩 **Mira qué ocupa tu disco** en un dónut de colores. El trozo más grande suele ser el culpable.
+- 🧹 **Limpia lo que no sirve**: temporales, cachés, restos de actualizaciones. Tus carpetas personales y tus contraseñas no se tocan.
+- 📦 **Desinstala de verdad.** Busca también lo que los programas dejan tirado al irse, y te lo enseña antes de borrar nada.
+- 👯 **Encuentra archivos repetidos.** Sí, `trabajo_final(2).docx`, va por ti.
+- 🚀 **Decide qué se abre al encender el PC**, y que deje de tardar lo que un café.
 
-**Funcionará en:** Windows 10 y 11 &nbsp;→&nbsp; **Primera versión, muy pronto**
+**Para** Windows · **[Descargar GZ Clean](https://github.com/gz-tools/gz-clean/releases/latest)**
 
 <br>
 
-## ❓ Preguntas frecuentes
+## 📥 ¿Y cuál de todos esos archivos me bajo?
 
-<details>
-<summary><b>¿Cuánto cuestan?</b></summary>
-<br>
-Nada. Son gratis, sin anuncios y sin versión «premium».
-</details>
+En la página de descarga verás una lista de nombres raros. Solo tienes que mirar cómo acaban:
 
-<details>
-<summary><b>¿Necesito crear una cuenta?</b></summary>
-<br>
-No. Las instalas y ya está.
-</details>
-
-<details>
-<summary><b>¿Qué hacen con mis datos?</b></summary>
-<br>
-Nada: no hay servidores de gz-tools ni se recoge información de uso. GZ Drop envía los archivos directamente entre tus dispositivos, GZ Clean no se conecta a internet y GZ Downloader solo habla con la web del vídeo y con GitHub, para saber si hay versión nueva.
-</details>
-
-<details>
-<summary><b>Windows dice «Windows protegió su PC». ¿Es normal?</b></summary>
-<br>
-Sí. Sale con los programas que aún no tienen firma digital, que cuesta dinero. Pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.
-</details>
-
-<details>
-<summary><b>¿Qué archivo me descargo?</b></summary>
-<br>
-
-| Tengo… | Descarga el que acaba en… |
+| Si tienes… | Coge el que acaba en… |
 | --- | --- |
-| Windows 10 u 11 | `x64-setup.exe` |
-| Ubuntu, Debian, Mint… | `.deb` |
-| Fedora, openSUSE… | `.rpm` |
-| Otro Linux | `.AppImage` |
-| Android (solo GZ Drop) | `.apk` |
+| **Windows** 10 u 11 | `setup.exe` (en GZ Clean, `.msi`) |
+| **Android** (solo GZ Drop) | `.apk` |
+| **Ubuntu, Debian o Mint** | `.deb` |
+| **Fedora u openSUSE** | `.rpm` |
+| **Otro Linux** | `.AppImage` |
 
+Si te da pereza hasta eso, en **[tools.gontzi.dev](https://tools.gontzi.dev)** está todo más masticado. Como hacen los pájaros con sus crías, pero sin el detalle desagradable.
+
+<br>
+
+## 🤔 Lo que todo el mundo pregunta
+
+<details>
+<summary><b>Windows me ha sacado una pantalla azul que da miedo</b></summary>
+<br>
+
+Tranquilidad. Es el aviso de «Windows protegió su PC», y sale con los programas que no han pagado una firma digital. Los pájaros no tienen tarjeta. Pulsa **Más información** y luego **Ejecutar de todas formas**.
+
+Descárgalos siempre desde aquí o desde [tools.gontzi.dev](https://tools.gontzi.dev), y así sabes que son los de verdad.
 </details>
 
 <details>
-<summary><b>He encontrado un fallo o tengo una idea</b></summary>
+<summary><b>¿Gratis, gratis? ¿Dónde está el truco?</b></summary>
 <br>
-¡Genial! Cuéntalo en la sección <b>Issues</b> de la app: <a href="https://github.com/gz-tools/gz-downloader/issues">GZ Downloader</a> · <a href="https://github.com/gz-tools/gz-drop/issues">GZ Drop</a> · <a href="https://github.com/gz-tools/gz-clean/issues">GZ Clean</a>.
+
+No hay truco. Ni versión «premium», ni prueba de 7 días, ni anuncios.
+</details>
+
+<details>
+<summary><b>¿Me espiáis?</b></summary>
+<br>
+
+No. No tenemos servidores ni recogemos nada sobre ti. Los tres miran en GitHub si hay versión nueva, y poco más: GZ Downloader se conecta además a la web del vídeo (y a SponsorBlock, si le pides que quite los patrocinios).
+</details>
+
+<details>
+<summary><b>¿Y si el alimoche se come algo que quería?</b></summary>
+<br>
+
+Lo que borras al explorar el disco, los archivos repetidos y los restos de programas van a la **Papelera**, así que puedes recuperarlos. Las cachés y los temporales sí se borran para siempre, pero nadie los ha echado nunca de menos.
+</details>
+
+<details>
+<summary><b>GZ Drop no encuentra mi otro aparato</b></summary>
+<br>
+
+Casi siempre es por una de estas: no están en el mismo wifi, uno de los dos tiene la app cerrada o estáis en una red de invitados, que no deja que los aparatos se vean. Si Windows pregunta por el firewall, permite las redes privadas.
+</details>
+
+<details>
+<summary><b>Algo falla, o tengo una idea buenísima</b></summary>
+<br>
+
+Queremos oír las dos cosas. Cuéntanoslo en la app que toque: [GZ Downloader](https://github.com/gz-tools/gz-downloader/issues) · [GZ Drop](https://github.com/gz-tools/gz-drop/issues) · [GZ Clean](https://github.com/gz-tools/gz-clean/issues). No hace falta saber de informática: con «hice esto y pasó esto otro» nos vale.
 </details>
 
 <br>
@@ -146,6 +161,7 @@ Sí. Sale con los programas que aún no tienen firma digital, que cuesta dinero.
 ---
 
 <p align="center">
-  <img src="assets/nido.png" width="64" alt="El nido de gz-tools"><br>
-  <sub>Pronto llegarán más pájaros al nido. 🪺</sub>
+  <img src="assets/nido.png" width="72" alt="El nido de GZ Tools, con tres huevos"><br>
+  <b>Quedan huevos por abrir.</b><br>
+  <sub>Algo se mueve ahí dentro. Pásate de vez en cuando.</sub>
 </p>
